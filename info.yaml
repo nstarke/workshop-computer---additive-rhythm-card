@@ -1,0 +1,5 @@
+Description: Additive rhythm generator — counts beats per bar, decomposes into 2+3 sub-groups, generates bass/snare/hihat/extra triggers with 4-bar mutations
+Language: C++ (ComputerCard)
+Creator: Nicholas Starke
+Version: 1.0
+Status: WIP

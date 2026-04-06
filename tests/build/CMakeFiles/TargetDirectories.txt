@@ -1,0 +1,3 @@
+/home/nick/Documents/git/auto-idm/additive_rhythm/tests/build/CMakeFiles/test_rhythm.dir
+/home/nick/Documents/git/auto-idm/additive_rhythm/tests/build/CMakeFiles/edit_cache.dir
+/home/nick/Documents/git/auto-idm/additive_rhythm/tests/build/CMakeFiles/rebuild_cache.dir
